@@ -1,0 +1,16 @@
+public class Main {
+    public static void main(String[] args) {
+        java.util.Scanner sc = new java.util.Scanner(System.in);
+        int n = sc.nextInt();
+        int count = 0;
+        while (n < 1000) {
+            if (n % 2 == 0) {
+                n = 3 * n + 1;
+            } else {
+                n = 2 * n + 2;
+            }
+            count++;
+        }
+        System.out.println(count);
+    }
+}
