@@ -1,12 +1,16 @@
+import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
-        java.util.Scanner sc = new java.util.Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
-        int exponent = 0;
-        while (n > 1) {
-            n /= 2;
-            exponent++;
+        for (int i = 1;; i++) {
+            n = n / 2;
+            if (n % 2 == 1) {
+                System.out.print(i);
+                break;
+            }
+            
         }
-        System.out.println(exponent);
+
     }
 }
