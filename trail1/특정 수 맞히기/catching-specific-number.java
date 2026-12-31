@@ -1,6 +1,7 @@
+import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
-        java.util.Scanner sc = new java.util.Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
         while (true) {
             int guess = sc.nextInt();
             if (guess == 25) {
