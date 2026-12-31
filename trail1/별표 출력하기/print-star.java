@@ -1,6 +1,7 @@
+import java.util.Scanner;
 public class Main {
     public static void main(String[] args) {
-        java.util.Scanner sc = new java.util.Scanner(System.in);
+        Scanner sc = new Scanner(System.in);
         int n = sc.nextInt();
         for (int row = 1; row < 2 * n; row++) {
             int stars = n - Math.abs(n - row);
